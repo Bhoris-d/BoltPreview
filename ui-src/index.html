@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>BoltPreview</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval' 'unsafe-eval'; worker-src blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self' blob: data:; style-src 'self' 'unsafe-inline' blob:; frame-src blob: about:; form-action 'none'; base-uri 'none'">
+<link rel="stylesheet" href="app.css"></head><body>
+<header id="bar">
+ <div class="side"><button id="x"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button><button id="full"><svg viewBox="0 0 16 16"><path d="M9.5 3H13v3.500M6.500 13H3V9.500M13 3L9 7M3 13l4-4"/></svg></button></div>
+ <div id="title"><b></b><span></span></div>
+ <div class="side r"><span id="nav" hidden><button id="prev"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button><button id="next"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button></span><button id="open"></button></div>
+</header>
+<main id="stage" tabindex="-1"></main><div id="spin" hidden role="status"></div><div id="badge" hidden></div>
+<i class="e" data-e="10" style="left:0;top:0;bottom:0;width:5px;cursor:ew-resize"></i><i class="e" data-e="11" style="right:0;top:0;bottom:0;width:4px;cursor:ew-resize"></i><i class="e" data-e="12" style="left:0;right:0;top:0;height:4px;cursor:ns-resize"></i><i class="e" data-e="15" style="left:0;right:0;bottom:0;height:5px;cursor:ns-resize"></i><i class="e" data-e="13" style="left:0;top:0;width:10px;height:10px;cursor:nwse-resize"></i><i class="e" data-e="14" style="right:0;top:0;width:10px;height:10px;cursor:nesw-resize"></i><i class="e" data-e="16" style="left:0;bottom:0;width:12px;height:12px;cursor:nesw-resize"></i><i class="e" data-e="17" style="right:0;bottom:0;width:12px;height:12px;cursor:nwse-resize"></i>
+<script type="module" src="main.js"></script></body></html>

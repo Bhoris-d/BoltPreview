@@ -1,0 +1,26 @@
+{
+  "name": "boltpreview",
+  "version": "1.8.0",
+  "private": true,
+  "description": "Preview files on Windows with the space bar",
+  "author": "Bruno Silva",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "pdfjs-dist": "6.5.438",
+    "three": "0.188.0",
+    "docx-preview": "0.4.1",
+    "jszip": "3.10.2",
+    "xlsx": "0.18.5",
+    "occt-import-js": "0.0.23",
+    "libheif-js": "1.23.7",
+    "rhino3dm": "9.2.0",
+    "marked": "18.4.4",
+    "pptx-preview": "1.0.7",
+    "@imagemagick/magick-wasm": "0.0.47",
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}

@@ -1,0 +1,1121 @@
+# Order / ordem: en, pt, es, it, de, zh, ja, ko, ru.  {x} = value.  "a | b" = singular | plural
+[close]
+Close
+Fechar
+Cerrar
+Chiudi
+Schließen
+关闭
+閉じる
+닫기
+Закрыть
+[closeTip]
+Close (Esc or Space)
+Fechar (Esc ou espaço)
+Cerrar (Esc o espacio)
+Chiudi (Esc o spazio)
+Schließen (Esc oder Leertaste)
+关闭（Esc 或空格键）
+閉じる（Esc またはスペース）
+닫기(Esc 또는 스페이스)
+Закрыть (Esc или пробел)
+[full]
+Full screen (F)
+Tela cheia (F)
+Pantalla completa (F)
+Schermo intero (F)
+Vollbild (F)
+全屏（F）
+全画面（F）
+전체 화면(F)
+Во весь экран (F)
+[prev]
+Previous
+Anterior
+Anterior
+Precedente
+Zurück
+上一个
+前へ
+이전
+Назад
+[next]
+Next
+Próximo
+Siguiente
+Successivo
+Weiter
+下一个
+次へ
+다음
+Далее
+[loading]
+Loading
+Carregando
+Cargando
+Caricamento
+Wird geladen
+正在加载
+読み込み中
+불러오는 중
+Загрузка
+[openTip]
+Open in the default app (Enter)
+Abrir no programa padrão (Enter)
+Abrir en el programa predeterminado (Enter)
+Apri nell'app predefinita (Invio)
+In der Standard-App öffnen (Eingabe)
+用默认程序打开（Enter）
+既定のアプリで開く（Enter）
+기본 앱에서 열기(Enter)
+Открыть в программе по умолчанию (Enter)
+[open]
+Open
+Abrir
+Abrir
+Apri
+Öffnen
+打开
+開く
+열기
+Открыть
+[openWith]
+Open with {app}
+Abrir com {app}
+Abrir con {app}
+Apri con {app}
+Mit {app} öffnen
+用 {app} 打开
+{app} で開く
+{app}(으)로 열기
+Открыть в {app}
+[ofCount]
+{i} of {n}
+{i} de {n}
+{i} de {n}
+{i} di {n}
+{i} von {n}
+第 {i} 个，共 {n} 个
+{i} / {n}
+{i}/{n}
+{i} из {n}
+[modified]
+Modified {date}
+Modificado em {date}
+Modificado el {date}
+Modificato: {date}
+Geändert: {date}
+修改时间：{date}
+更新日時：{date}
+수정한 날짜: {date}
+Изменён: {date}
+[empty]
+Empty file
+Arquivo vazio
+Archivo vacío
+File vuoto
+Leere Datei
+空文件
+空のファイル
+빈 파일
+Пустой файл
+[tooBig]
+File too large to preview
+Arquivo grande demais para a prévia
+Archivo demasiado grande para la vista previa
+File troppo grande per l'anteprima
+Datei zu groß für die Vorschau
+文件太大，无法预览
+ファイルが大きすぎてプレビューできません
+파일이 너무 커서 미리 볼 수 없습니다
+Файл слишком большой для просмотра
+[tooSlow]
+It took too long to open
+Demorou demais para abrir
+Tardó demasiado en abrirse
+L'apertura ha richiesto troppo tempo
+Das Öffnen hat zu lange gedauert
+打开时间过长
+開くのに時間がかかりすぎました
+여는 데 시간이 너무 오래 걸렸습니다
+Открытие заняло слишком много времени
+[winThumb]
+Windows thumbnail
+Miniatura do Windows
+Miniatura de Windows
+Miniatura di Windows
+Windows-Miniaturansicht
+Windows 缩略图
+Windows のサムネイル
+Windows 미리 보기 이미지
+Эскиз Windows
+[embedded]
+Preview stored in the file
+Prévia salva dentro do arquivo
+Vista previa guardada en el archivo
+Anteprima salvata nel file
+In der Datei gespeicherte Vorschau
+文件内保存的预览图
+ファイル内に保存されたプレビュー
+파일에 저장된 미리 보기
+Эскиз, сохранённый в файле
+[noEmbedded]
+This file has no preview stored in it
+Este arquivo não guarda uma prévia dentro dele
+Este archivo no guarda una vista previa
+Questo file non contiene un'anteprima
+Diese Datei enthält keine gespeicherte Vorschau
+此文件内没有保存预览图
+このファイルにはプレビューが保存されていません
+이 파일에는 저장된 미리 보기가 없습니다
+В этом файле нет сохранённого эскиза
+[folders]
+{n} folder | {n} folders
+{n} pasta | {n} pastas
+{n} carpeta | {n} carpetas
+{n} cartella | {n} cartelle
+{n} Ordner
+{n} 个文件夹
+フォルダー {n} 個
+폴더 {n}개
+Папок: {n}
+[files]
+{n} file | {n} files
+{n} arquivo | {n} arquivos
+{n} archivo | {n} archivos
+{n} file
+{n} Datei | {n} Dateien
+{n} 个文件
+ファイル {n} 個
+파일 {n}개
+Файлов: {n}
+[outside]
+{size} outside subfolders
+{size} fora das subpastas
+{size} fuera de las subcarpetas
+{size} esclusi i file nelle sottocartelle
+{size} ohne Unterordner
+{size}（不含子文件夹）
+{size}（サブフォルダーを除く）
+{size}(하위 폴더 제외)
+{size} без вложенных папок
+[folder]
+Folder
+Pasta
+Carpeta
+Cartella
+Ordner
+文件夹
+フォルダー
+폴더
+Папка
+[more]
+and {n} more
+e mais {n}
+y {n} más
+e altri {n}
+und {n} weitere
+还有 {n} 项
+他 {n} 件
+외 {n}개
+и ещё {n}
+[noVideo]
+This video can't play here. Open it in the default app.
+Este vídeo não toca aqui. Abra no programa padrão.
+Este vídeo no se reproduce aquí. Ábrelo en el programa predeterminado.
+Questo video non si riproduce qui. Aprilo nell'app predefinita.
+Dieses Video lässt sich hier nicht abspielen. Öffnen Sie es in der Standard-App.
+此视频无法在这里播放，请用默认程序打开。
+この動画はここでは再生できません。既定のアプリで開いてください。
+이 동영상은 여기서 재생할 수 없습니다. 기본 앱에서 여세요.
+Это видео здесь не воспроизводится. Откройте его в программе по умолчанию.
+[noMedia]
+This format can't play here. Open it in the default app.
+Este formato não toca aqui. Abra no programa padrão.
+Este formato no se reproduce aquí. Ábrelo en el programa predeterminado.
+Questo formato non si riproduce qui. Aprilo nell'app predefinita.
+Dieses Format lässt sich hier nicht abspielen. Öffnen Sie es in der Standard-App.
+此格式无法在这里播放，请用默认程序打开。
+この形式はここでは再生できません。既定のアプリで開いてください。
+이 형식은 여기서 재생할 수 없습니다. 기본 앱에서 여세요.
+Этот формат здесь не воспроизводится. Откройте файл в программе по умолчанию.
+[premiere]
+Premiere Pro project
+Projeto do Premiere Pro
+Proyecto de Premiere Pro
+Progetto Premiere Pro
+Premiere Pro-Projekt
+Premiere Pro 项目
+Premiere Pro プロジェクト
+Premiere Pro 프로젝트
+Проект Premiere Pro
+[aftereffects]
+After Effects project
+Projeto do After Effects
+Proyecto de After Effects
+Progetto After Effects
+After Effects-Projekt
+After Effects 项目
+After Effects プロジェクト
+After Effects 프로젝트
+Проект After Effects
+[audition]
+Audition session
+Sessão do Audition
+Sesión de Audition
+Sessione Audition
+Audition-Sitzung
+Audition 会话
+Audition セッション
+Audition 세션
+Сеанс Audition
+[sequences]
+Sequences
+Sequências
+Secuencias
+Sequenze
+Sequenzen
+序列
+シーケンス
+시퀀스
+Последовательности
+[media]
+Media
+Mídias
+Medios
+Contenuti multimediali
+Medien
+媒体
+メディア
+미디어
+Медиафайлы
+[comps]
+Compositions
+Composições
+Composiciones
+Composizioni
+Kompositionen
+合成
+コンポジション
+컴포지션
+Композиции
+[foldersTitle]
+Folders
+Pastas
+Carpetas
+Cartelle
+Ordner
+文件夹
+フォルダー
+폴더
+Папки
+[tracks]
+Tracks
+Faixas
+Pistas
+Tracce
+Spuren
+轨道
+トラック
+트랙
+Дорожки
+[audioFiles]
+Audio files
+Arquivos de áudio
+Archivos de audio
+File audio
+Audiodateien
+音频文件
+オーディオファイル
+오디오 파일
+Аудиофайлы
+[content]
+Contents
+Conteúdo
+Contenido
+Contenuto
+Inhalt
+内容
+内容
+내용
+Содержимое
+[page]
+Page {i}
+Página {i}
+Página {i}
+Pagina {i}
+Seite {i}
+第 {i} 页
+{i} ページ
+{i}페이지
+Страница {i}
+[pageOf]
+page {i} of {n}
+página {i} de {n}
+página {i} de {n}
+pagina {i} di {n}
+Seite {i} von {n}
+第 {i} 页，共 {n} 页
+{i} / {n} ページ
+{i}/{n}페이지
+страница {i} из {n}
+[pages]
+{n} page | {n} pages
+{n} página | {n} páginas
+{n} página | {n} páginas
+{n} pagina | {n} pagine
+{n} Seite | {n} Seiten
+{n} 页
+{n} ページ
+{n}페이지
+Страниц: {n}
+[slides]
+{n} slide | {n} slides
+{n} slide | {n} slides
+{n} diapositiva | {n} diapositivas
+{n} diapositiva | {n} diapositive
+{n} Folie | {n} Folien
+{n} 张幻灯片
+スライド {n} 枚
+슬라이드 {n}장
+Слайдов: {n}
+[lines]
+{n} line | {n} lines
+{n} linha | {n} linhas
+{n} línea | {n} líneas
+{n} riga | {n} righe
+{n} Zeile | {n} Zeilen
+{n} 行
+{n} 行
+{n}줄
+Строк: {n}
+[colors]
+{n} color | {n} colors
+{n} cor | {n} cores
+{n} color | {n} colores
+{n} colore | {n} colori
+{n} Farbe | {n} Farben
+{n} 种颜色
+{n} 色
+색상 {n}개
+Цветов: {n}
+[brushes]
+{n} brush | {n} brushes
+{n} pincel | {n} pincéis
+{n} pincel | {n} pinceles
+{n} pennello | {n} pennelli
+{n} Pinsel
+{n} 个画笔
+ブラシ {n} 個
+브러시 {n}개
+Кистей: {n}
+[items]
+{n} item | {n} items
+{n} item | {n} itens
+{n} elemento | {n} elementos
+{n} elemento | {n} elementi
+{n} Element | {n} Elemente
+{n} 个项目
+{n} 項目
+항목 {n}개
+Элементов: {n}
+[zipSizes]
+{a} compressed, {b} expanded
+{a} compactado, {b} aberto
+{a} comprimido, {b} descomprimido
+{a} compressi, {b} estratti
+{a} komprimiert, {b} entpackt
+压缩后 {a}，解压后 {b}
+圧縮 {a}、展開後 {b}
+압축 {a}, 압축 해제 {b}
+{a} в архиве, {b} после распаковки
+[triangles]
+{n} triangle | {n} triangles
+{n} triângulo | {n} triângulos
+{n} triángulo | {n} triángulos
+{n} triangolo | {n} triangoli
+{n} Dreieck | {n} Dreiecke
+{n} 个三角面
+三角形 {n} 個
+삼각형 {n}개
+Треугольников: {n}
+[oldBrush]
+Brushes from an old Photoshop version
+Pincéis de uma versão antiga do Photoshop
+Pinceles de una versión antigua de Photoshop
+Pennelli di una vecchia versione di Photoshop
+Pinsel aus einer alten Photoshop-Version
+旧版 Photoshop 的画笔
+古いバージョンの Photoshop のブラシです
+이전 버전 Photoshop의 브러시입니다
+Кисти из старой версии Photoshop
+[noBrush]
+This file has no brush images
+Este arquivo não traz a imagem dos pincéis
+Este archivo no incluye la imagen de los pinceles
+Questo file non contiene le immagini dei pennelli
+Diese Datei enthält keine Pinselbilder
+此文件不含画笔图像
+このファイルにはブラシの画像がありません
+이 파일에는 브러시 이미지가 없습니다
+В этом файле нет изображений кистей
+[noCamera]
+This camera model is not recognized yet
+Este modelo de câmera ainda não é reconhecido
+Este modelo de cámara aún no se reconoce
+Questo modello di fotocamera non è ancora riconosciuto
+Dieses Kameramodell wird noch nicht erkannt
+暂不支持此相机型号
+このカメラの機種にはまだ対応していません
+아직 지원하지 않는 카메라 모델입니다
+Эта модель камеры пока не поддерживается
+[needPlugin]
+This format needs a plugin to be shown here
+Este formato precisa de um plugin para aparecer aqui
+Este formato necesita un plugin para mostrarse aquí
+Questo formato richiede un plugin per essere mostrato qui
+Für dieses Format wird ein Plugin benötigt
+此格式需要插件才能显示
+この形式を表示するにはプラグインが必要です
+이 형식을 표시하려면 플러그인이 필요합니다
+Для этого формата нужен плагин
+[noIcon]
+Icon with no readable image
+Ícone sem imagem legível
+Icono sin imagen legible
+Icona senza immagine leggibile
+Symbol ohne lesbares Bild
+图标中没有可读取的图像
+読み取れる画像がないアイコンです
+읽을 수 있는 이미지가 없는 아이콘입니다
+В значке нет читаемого изображения
+[noMesh]
+This .3dm was saved without display meshes. In Rhino, save it from a shaded view.
+Este .3dm foi salvo sem malhas de visualização. No Rhino, salve com a vista sombreada.
+Este .3dm se guardó sin mallas de visualización. En Rhino, guárdalo con la vista sombreada.
+Questo .3dm è stato salvato senza mesh di visualizzazione. In Rhino, salvalo con la vista ombreggiata.
+Diese .3dm wurde ohne Anzeigenetze gespeichert. Speichern Sie sie in Rhino mit schattierter Ansicht.
+此 .3dm 文件保存时没有显示网格。请在 Rhino 的着色视图中重新保存。
+この .3dm には表示用メッシュが保存されていません。Rhino のシェーディング表示で保存し直してください。
+이 .3dm 파일은 표시용 메시 없이 저장되었습니다. Rhino의 음영 보기에서 다시 저장하세요.
+Этот .3dm сохранён без сеток отображения. Сохраните его в Rhino из тонированного вида.
+[noGeometry]
+Model with no visible geometry
+Modelo sem geometria visível
+Modelo sin geometría visible
+Modello senza geometria visibile
+Modell ohne sichtbare Geometrie
+模型中没有可见的几何体
+表示できる形状がないモデルです
+표시할 형상이 없는 모델입니다
+В модели нет видимой геометрии
+[emptySheet]
+Empty sheet
+Planilha vazia
+Hoja vacía
+Foglio vuoto
+Leeres Blatt
+空工作表
+空のシート
+빈 시트
+Пустой лист
+[firstRows]
+Showing the first {n} rows. Open the file to see everything.
+Mostrando as primeiras {n} linhas. Abra o arquivo para ver tudo.
+Se muestran las primeras {n} filas. Abre el archivo para verlo todo.
+Sono mostrate le prime {n} righe. Apri il file per vedere tutto.
+Die ersten {n} Zeilen werden angezeigt. Öffnen Sie die Datei, um alles zu sehen.
+仅显示前 {n} 行。打开文件可查看全部内容。
+最初の {n} 行を表示しています。すべて見るにはファイルを開いてください。
+처음 {n}행만 표시합니다. 전체를 보려면 파일을 여세요.
+Показаны первые {n} строк. Откройте файл, чтобы увидеть всё.
+[beginning]
+Showing the beginning
+Mostrando o começo
+Se muestra el principio
+È mostrata la parte iniziale
+Nur der Anfang wird angezeigt
+仅显示开头部分
+先頭部分のみ表示
+앞부분만 표시
+Показано только начало
+[aiNoPdf]
+This .ai was saved without PDF compatibility
+Este .ai foi salvo sem compatibilidade com PDF
+Este .ai se guardó sin compatibilidad con PDF
+Questo .ai è stato salvato senza compatibilità PDF
+Diese .ai wurde ohne PDF-Kompatibilität gespeichert
+此 .ai 文件保存时未启用 PDF 兼容
+この .ai は PDF 互換なしで保存されています
+이 .ai 파일은 PDF 호환 없이 저장되었습니다
+Этот .ai сохранён без совместимости с PDF
+[badPdf]
+Invalid PDF
+PDF inválido
+PDF no válido
+PDF non valido
+Ungültige PDF-Datei
+PDF 文件无效
+無効な PDF です
+잘못된 PDF입니다
+Недопустимый PDF
+[lockedPdf]
+Password-protected PDF. Open it in the default app.
+PDF protegido por senha. Abra no programa padrão.
+PDF protegido con contraseña. Ábrelo en el programa predeterminado.
+PDF protetto da password. Aprilo nell'app predefinita.
+Passwortgeschützte PDF-Datei. Öffnen Sie sie in der Standard-App.
+PDF 受密码保护，请用默认程序打开。
+パスワードで保護された PDF です。既定のアプリで開いてください。
+암호로 보호된 PDF입니다. 기본 앱에서 여세요.
+PDF защищён паролем. Откройте его в программе по умолчанию.
+[version]
+Version {v}
+Versão {v}
+Versión {v}
+Versione {v}
+Version {v}
+版本 {v}
+バージョン {v}
+버전 {v}
+Версия {v}
+[by]
+Developed by {name}
+Desenvolvido por {name}
+Desarrollado por {name}
+Sviluppato da {name}
+Entwickelt von {name}
+开发者：{name}
+開発者：{name}
+개발자: {name}
+Разработчик: {name}
+[use1]
+For personal and internal use.
+Software de uso pessoal e interno.
+Software de uso personal e interno.
+Software per uso personale e interno.
+Nur für den persönlichen und internen Gebrauch.
+本软件仅供个人和内部使用。
+個人利用および組織内利用のためのソフトウェアです。
+개인 및 내부용 소프트웨어입니다.
+Программа для личного и внутреннего использования.
+[use2]
+Sale and external distribution are prohibited.
+Venda e distribuição externa proibidas.
+Prohibidas la venta y la distribución externa.
+Vietate la vendita e la distribuzione esterna.
+Verkauf und externe Weitergabe sind untersagt.
+禁止销售和对外分发。
+販売および外部への配布を禁じます。
+판매 및 외부 배포를 금지합니다.
+Продажа и распространение за пределы организации запрещены.
+[third]
+Uses third-party components under their own licenses.
+Usa componentes de terceiros, que seguem as próprias licenças.
+Usa componentes de terceros con sus propias licencias.
+Usa componenti di terze parti con licenze proprie.
+Verwendet Komponenten Dritter mit eigenen Lizenzen.
+使用了第三方组件，各组件遵循其自身许可证。
+サードパーティ製コンポーネントには、それぞれのライセンスが適用されます。
+타사 구성 요소에는 각각의 라이선스가 적용됩니다.
+Сторонние компоненты распространяются по своим лицензиям.
+[licenses]
+View licenses
+Ver licenças
+Ver licencias
+Mostra licenze
+Lizenzen anzeigen
+查看许可证
+ライセンスを表示
+라이선스 보기
+Лицензии
+[hello]
+Select a file and press Space
+Selecione um arquivo e aperte espaço
+Selecciona un archivo y pulsa espacio
+Seleziona un file e premi spazio
+Datei auswählen und Leertaste drücken
+选中文件，按空格键
+ファイルを選んでスペースキーを押す
+파일을 선택하고 스페이스를 누르세요
+Выберите файл и нажмите пробел
+[hello2]
+Works in File Explorer and on the desktop. BoltPreview stays in the blue icon near the clock.
+Funciona no Explorador de Arquivos e na Área de Trabalho. O BoltPreview fica no ícone azul, perto do relógio.
+Funciona en el Explorador de archivos y en el escritorio. BoltPreview queda en el icono azul, junto al reloj.
+Funziona in Esplora file e sul desktop. BoltPreview resta nell'icona blu vicino all'orologio.
+Funktioniert im Explorer und auf dem Desktop. BoltPreview bleibt im blauen Symbol neben der Uhr.
+可在文件资源管理器和桌面上使用。BoltPreview 位于时钟旁的蓝色图标中。
+エクスプローラーとデスクトップで使えます。BoltPreview は時計の近くの青いアイコンに常駐します。
+파일 탐색기와 바탕 화면에서 작동합니다. BoltPreview는 시계 옆 파란색 아이콘에 있습니다.
+Работает в Проводнике и на рабочем столе. BoltPreview находится в синем значке рядом с часами.
+[kSpace]
+Space
+Espaço
+Espacio
+Spazio
+Leertaste
+空格
+スペース
+스페이스
+Пробел
+[kEnter]
+Enter
+Enter
+Enter
+Invio
+Eingabe
+Enter
+Enter
+Enter
+Enter
+[kEdges]
+Edges
+Bordas
+Bordes
+Bordi
+Ränder
+边框
+枠
+테두리
+Края
+[dSpace]
+Opens and closes the preview
+Abre e fecha a prévia
+Abre y cierra la vista previa
+Apre e chiude l'anteprima
+Öffnet und schließt die Vorschau
+打开和关闭预览
+プレビューを開く・閉じる
+미리 보기 열기 및 닫기
+Открыть или закрыть просмотр
+[dArrows]
+Go to another file without closing
+Passa para outro arquivo sem fechar
+Pasa a otro archivo sin cerrar
+Passa a un altro file senza chiudere
+Andere Datei zeigen, ohne zu schließen
+不关闭窗口，切换到其他文件
+閉じずに別のファイルへ移動
+닫지 않고 다른 파일로 이동
+Перейти к другому файлу, не закрывая
+[dEnter]
+Opens in the default app
+Abre no programa padrão
+Abre en el programa predeterminado
+Apre nell'app predefinita
+Öffnet in der Standard-App
+用默认程序打开
+既定のアプリで開く
+기본 앱에서 열기
+Открыть в программе по умолчанию
+[dEdges]
+Drag to resize; the size is saved
+Arraste para redimensionar; o tamanho fica salvo
+Arrastra para cambiar el tamaño; se guarda
+Trascina per ridimensionare; viene salvato
+Ziehen ändert die Größe; sie wird gemerkt
+拖动可调整大小，并会记住
+ドラッグでサイズ変更（サイズは保存されます）
+끌어서 크기 조정(크기가 저장됨)
+Потяните, чтобы изменить размер; он сохранится
+[autostart]
+Start with Windows
+Iniciar junto com o Windows
+Iniciar con Windows
+Avvia con Windows
+Mit Windows starten
+随 Windows 启动
+Windows の起動時に開始
+Windows 시작 시 실행
+Запускать вместе с Windows
+[about]
+About
+Sobre
+Acerca de
+Informazioni
+Info
+关于
+バージョン情報
+정보
+О программе
+[gotIt]
+Got it
+Entendi
+Entendido
+Ho capito
+Verstanden
+知道了
+OK
+확인
+Понятно
+[language]
+Language
+Idioma
+Idioma
+Lingua
+Sprache
+语言
+言語
+언어
+Язык
+[autoLang]
+Automatic (Windows language)
+Automático (idioma do Windows)
+Automático (idioma de Windows)
+Automatica (lingua di Windows)
+Automatisch (Windows-Sprache)
+自动（Windows 语言）
+自動（Windows の言語）
+자동(Windows 언어)
+Автоматически (язык Windows)
+[plugins]
+Plugins
+Plugins
+Plugins
+Plugin
+Plugins
+插件
+プラグイン
+플러그인
+Плагины
+[badManifest]
+The plugin.json is invalid
+O plugin.json está inválido
+El plugin.json no es válido
+Il file plugin.json non è valido
+Die plugin.json ist ungültig
+plugin.json 无效
+plugin.json が無効です
+plugin.json이 잘못되었습니다
+Недопустимый plugin.json
+[badId]
+The plugin "id" may only have lowercase letters, numbers and hyphens
+O "id" do plugin deve ter só letras minúsculas, números e hífen
+El "id" del plugin solo admite minúsculas, números y guiones
+L'"id" del plugin può contenere solo minuscole, numeri e trattini
+Die Plugin-"id" darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten
+插件的 "id" 只能包含小写字母、数字和连字符
+プラグインの "id" に使えるのは小文字、数字、ハイフンだけです
+플러그인 "id"에는 소문자, 숫자, 하이픈만 쓸 수 있습니다
+В "id" плагина допустимы только строчные латинские буквы, цифры и дефис
+[badApi]
+This plugin was made for another version of BoltPreview
+Este plugin foi feito para outra versão do BoltPreview
+Este plugin se hizo para otra versión de BoltPreview
+Questo plugin è stato creato per un'altra versione di BoltPreview
+Dieses Plugin wurde für eine andere BoltPreview-Version erstellt
+此插件适用于其他版本的 BoltPreview
+このプラグインは別のバージョンの BoltPreview 用です
+다른 버전의 BoltPreview용 플러그인입니다
+Этот плагин создан для другой версии BoltPreview
+[noExt]
+The plugin doesn't say which formats it opens
+O plugin não diz quais formatos abre
+El plugin no indica qué formatos abre
+Il plugin non indica quali formati apre
+Das Plugin gibt nicht an, welche Formate es öffnet
+插件未说明可打开哪些格式
+プラグインに対応形式が書かれていません
+플러그인에 지원하는 형식이 적혀 있지 않습니다
+Плагин не указывает, какие форматы открывает
+[brokenZip]
+The plugin file is damaged
+O arquivo do plugin está danificado
+El archivo del plugin está dañado
+Il file del plugin è danneggiato
+Die Plugin-Datei ist beschädigt
+插件文件已损坏
+プラグインのファイルが壊れています
+플러그인 파일이 손상되었습니다
+Файл плагина повреждён
+[badFile]
+The plugin contains a file that is not allowed: {f}
+O plugin contém um arquivo que não é permitido: {f}
+El plugin contiene un archivo no permitido: {f}
+Il plugin contiene un file non consentito: {f}
+Das Plugin enthält eine nicht erlaubte Datei: {f}
+插件包含不允许的文件：{f}
+許可されていないファイルが含まれています：{f}
+허용되지 않는 파일이 들어 있습니다: {f}
+Плагин содержит недопустимый файл: {f}
+[missing]
+The plugin.json or main.js is missing
+Faltam o plugin.json ou o main.js dentro do plugin
+Falta el plugin.json o el main.js
+Manca il file plugin.json o main.js
+plugin.json oder main.js fehlt
+缺少 plugin.json 或 main.js
+plugin.json または main.js がありません
+plugin.json 또는 main.js가 없습니다
+Отсутствует plugin.json или main.js
+[pluginFailed]
+The plugin {name} couldn't open this file
+O plugin {name} não conseguiu abrir este arquivo
+El plugin {name} no pudo abrir este archivo
+Il plugin {name} non è riuscito ad aprire questo file
+Das Plugin {name} konnte diese Datei nicht öffnen
+插件 {name} 无法打开此文件
+プラグイン {name} はこのファイルを開けませんでした
+{name} 플러그인이 이 파일을 열지 못했습니다
+Плагин {name} не смог открыть этот файл
+[install]
+Install plugin
+Instalar plugin
+Instalar plugin
+Installa plugin
+Plugin installieren
+安装插件
+プラグインをインストール
+플러그인 설치
+Установить плагин
+[update]
+Update plugin
+Atualizar plugin
+Actualizar plugin
+Aggiorna plugin
+Plugin aktualisieren
+更新插件
+プラグインを更新
+플러그인 업데이트
+Обновить плагин
+[installing]
+Installing…
+Instalando…
+Instalando…
+Installazione…
+Wird installiert …
+正在安装…
+インストール中…
+설치 중…
+Установка…
+[current]
+Installed now: version {v}
+Instalado agora: versão {v}
+Instalado ahora: versión {v}
+Installata ora: versione {v}
+Derzeit installiert: Version {v}
+当前已安装：版本 {v}
+現在のバージョン：{v}
+현재 설치됨: 버전 {v}
+Сейчас установлена версия {v}
+[isolated]
+Plugins run isolated: no internet and no access to the computer, only to the file you open.
+O plugin roda isolado: sem internet e sem acesso ao computador, só ao arquivo que você abrir.
+El plugin se ejecuta aislado: sin internet ni acceso al equipo, solo al archivo que abras.
+Il plugin è isolato: niente internet né accesso al computer, solo al file che apri.
+Plugins laufen isoliert: ohne Internet und ohne Zugriff auf den Computer, nur auf die geöffnete Datei.
+插件在隔离环境中运行：不能联网，也不能访问电脑，只能读取你打开的文件。
+プラグインは隔離されて動作します。インターネットやパソコンにはアクセスできず、開いたファイルだけを読み取ります。
+플러그인은 격리되어 실행됩니다. 인터넷이나 컴퓨터에 접근할 수 없고, 연 파일만 읽을 수 있습니다.
+Плагин изолирован: без интернета и доступа к компьютеру, только к открытому вами файлу.
+[pVersion]
+version {v}
+versão {v}
+versión {v}
+versione {v}
+Version {v}
+版本 {v}
+バージョン {v}
+버전 {v}
+версия {v}
+[pAuthor]
+by {v}
+por {v}
+por {v}
+di {v}
+von {v}
+作者：{v}
+作者：{v}
+제작: {v}
+автор: {v}
+[pLicense]
+{v} license
+licença {v}
+licencia {v}
+licenza {v}
+Lizenz: {v}
+许可证：{v}
+ライセンス：{v}
+라이선스: {v}
+лицензия {v}
+[opens]
+Opens: {v}
+Abre: {v}
+Abre: {v}
+Apre: {v}
+Öffnet: {v}
+可打开：{v}
+対応形式：{v}
+지원 형식: {v}
+Открывает: {v}
+[openFolder]
+Open folder
+Abrir pasta
+Abrir carpeta
+Apri cartella
+Ordner öffnen
+打开文件夹
+フォルダーを開く
+폴더 열기
+Открыть папку
+[another]
+To install another one, select a .boltplugin file and press Space.
+Para instalar outro, selecione um arquivo .boltplugin e aperte espaço.
+Para instalar otro, selecciona un archivo .boltplugin y pulsa espacio.
+Per installarne un altro, seleziona un file .boltplugin e premi spazio.
+Um ein weiteres zu installieren, wählen Sie eine .boltplugin-Datei aus und drücken Sie die Leertaste.
+要安装其他插件，请选中 .boltplugin 文件并按空格键。
+別のプラグインを入れるには、.boltplugin ファイルを選んでスペースキーを押してください。
+다른 플러그인을 설치하려면 .boltplugin 파일을 선택하고 스페이스를 누르세요.
+Чтобы установить другой, выберите файл .boltplugin и нажмите пробел.
+[none]
+No plugins installed. To install one, select a .boltplugin file and press Space.
+Nenhum plugin instalado. Para instalar, selecione um arquivo .boltplugin e aperte espaço.
+No hay plugins instalados. Para instalar uno, selecciona un archivo .boltplugin y pulsa espacio.
+Nessun plugin installato. Per installarne uno, seleziona un file .boltplugin e premi spazio.
+Keine Plugins installiert. Wählen Sie eine .boltplugin-Datei aus und drücken Sie die Leertaste.
+尚未安装插件。要安装，请选中 .boltplugin 文件并按空格键。
+プラグインはありません。入れるには、.boltplugin ファイルを選んでスペースキーを押してください。
+설치된 플러그인이 없습니다. 설치하려면 .boltplugin 파일을 선택하고 스페이스를 누르세요.
+Плагины не установлены. Чтобы установить, выберите файл .boltplugin и нажмите пробел.
+[remove]
+Remove
+Remover
+Quitar
+Rimuovi
+Entfernen
+移除
+削除
+제거
+Удалить
+[confirm]
+Confirm
+Confirmar
+Confirmar
+Conferma
+Bestätigen
+确认
+確認
+확인
+Подтвердить
+[noteOk]
+Plugin installed.
+Plugin instalado.
+Plugin instalado.
+Plugin installato.
+Plugin installiert.
+插件已安装。
+プラグインをインストールしました。
+플러그인을 설치했습니다.
+Плагин установлен.
+[noteFail]
+The plugin could not be installed.
+Não foi possível instalar o plugin.
+No se pudo instalar el plugin.
+Impossibile installare il plugin.
+Das Plugin konnte nicht installiert werden.
+无法安装插件。
+プラグインをインストールできませんでした。
+플러그인을 설치하지 못했습니다.
+Не удалось установить плагин.
+[noteGone]
+Plugin removed.
+Plugin removido.
+Plugin quitado.
+Plugin rimosso.
+Plugin entfernt.
+插件已移除。
+プラグインを削除しました。
+플러그인을 제거했습니다.
+Плагин удалён.
+[w_needWebView]
+BoltPreview needs Microsoft Edge WebView2, which comes with Windows 11 but was not found here.\n\nOpen the Microsoft download page?
+O BoltPreview precisa do Microsoft Edge WebView2, que já vem no Windows 11 mas não foi encontrado aqui.\n\nAbrir a página de download da Microsoft?
+BoltPreview necesita Microsoft Edge WebView2, que viene con Windows 11 pero no se encontró aquí.\n\n¿Abrir la página de descarga de Microsoft?
+BoltPreview richiede Microsoft Edge WebView2, incluso in Windows 11 ma non trovato qui.\n\nAprire la pagina di download di Microsoft?
+BoltPreview benötigt Microsoft Edge WebView2. Es gehört zu Windows 11, wurde hier aber nicht gefunden.\n\nDownloadseite von Microsoft öffnen?
+BoltPreview 需要 Microsoft Edge WebView2。Windows 11 自带此组件，但此处未找到。\n\n是否打开 Microsoft 下载页面？
+BoltPreview には Microsoft Edge WebView2 が必要です。Windows 11 に付属していますが、見つかりませんでした。\n\nMicrosoft のダウンロードページを開きますか？
+BoltPreview에는 Microsoft Edge WebView2가 필요합니다. Windows 11에 포함되어 있지만 찾을 수 없습니다.\n\nMicrosoft 다운로드 페이지를 열까요?
+Для BoltPreview нужен Microsoft Edge WebView2. Он входит в Windows 11, но здесь не найден.\n\nОткрыть страницу загрузки Microsoft?
+[w_noLoader]
+WebView2Loader.dll was not found. Reinstall BoltPreview.
+Arquivo WebView2Loader.dll não encontrado. Reinstale o BoltPreview.
+No se encontró WebView2Loader.dll. Reinstala BoltPreview.
+WebView2Loader.dll non trovato. Reinstalla BoltPreview.
+WebView2Loader.dll wurde nicht gefunden. Installieren Sie BoltPreview neu.
+未找到 WebView2Loader.dll。请重新安装 BoltPreview。
+WebView2Loader.dll が見つかりません。BoltPreview を再インストールしてください。
+WebView2Loader.dll을 찾을 수 없습니다. BoltPreview를 다시 설치하세요.
+Файл WebView2Loader.dll не найден. Переустановите BoltPreview.
+[w_paused]
+paused
+pausado
+en pausa
+in pausa
+pausiert
+已暂停
+一時停止中
+일시 중지됨
+приостановлено
+[w_active]
+Space bar active
+Barra de espaço ativa
+Barra espaciadora activa
+Barra spaziatrice attiva
+Leertaste aktiv
+启用空格键
+スペースキーを有効にする
+스페이스바 사용
+Пробел включён
+[w_sizes]
+Reset window sizes
+Voltar ao tamanho automático
+Volver al tamaño automático
+Ripristina le dimensioni automatiche
+Automatische Fenstergröße wiederherstellen
+恢复自动窗口大小
+ウィンドウサイズを自動に戻す
+창 크기를 자동으로 되돌리기
+Вернуть автоматический размер
+[w_help]
+How to use
+Como usar
+Cómo usar
+Come si usa
+Bedienung
+使用方法
+使い方
+사용 방법
+Как пользоваться
+[w_quit]
+Quit
+Sair
+Salir
+Esci
+Beenden
+退出
+終了
+종료
+Выход
+[i_required]
+BoltPreview (required)
+BoltPreview (obrigatório)
+BoltPreview (obligatorio)
+BoltPreview (obbligatorio)
+BoltPreview (erforderlich)
+BoltPreview（必需）
+BoltPreview（必須）
+BoltPreview(필수)
+BoltPreview (обязательно)
+[i_run]
+Open BoltPreview now
+Abrir o BoltPreview agora
+Abrir BoltPreview ahora
+Apri BoltPreview ora
+BoltPreview jetzt öffnen
+立即打开 BoltPreview
+今すぐ BoltPreview を開く
+지금 BoltPreview 열기
+Открыть BoltPreview сейчас
