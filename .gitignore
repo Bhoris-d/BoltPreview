@@ -1,0 +1,8 @@
+node_modules/
+ui/
+stage/
+obj/
+build/
+*.exe
+*.zip
+*.boltplugin

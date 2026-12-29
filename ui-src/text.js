@@ -1,8 +1,8 @@
 import { t as tr } from './i18n.js';
-import { marked } from 'marked'; import { el, fetchAll, fetchRange, decodeText, size } from './util.js';
+import { marked } from 'marked'; import { zoomable, el, fetchAll, fetchRange, decodeText, size } from './util.js';
 const LIM = 1.5e6, part = async c => { const u = c.m.size ? c.m.size > LIM ? await fetchRange(c, 0, LIM - 1) : await fetchAll(c) : new Uint8Array(); return decodeText(u); };
 export async function text(c) { let t = await part(c); if (c.ext === 'json' && t.length < 5e5 && !t.trim().includes('\n')) try { t = JSON.stringify(JSON.parse(t), null, 2); } catch {}
-  const p = el('pre', /^(txt|log|srt|vtt|)$/.test(c.ext) ? 'wrap' : '', t); const n = t.split('\n').length; if (c.show(p, 780, Math.max(260, Math.min(n * 20 + 40, 760)), 'doc') && c.m.size > LIM) c.badge(`${tr('beginning')} · ${size(c.m.size)}`); else c.sub(tr('lines', { n })); }
+  const p = el('pre', /^(txt|log|srt|vtt|)$/.test(c.ext) ? 'wrap' : '', t); const n = t.split('\n').length; zoomable(c, p, z => p.style.fontSize = 12.5 * z + 'px', { max: 4, note: c.m.size > LIM ? tr('beginning') : '' }); if (c.show(p, 780, Math.max(260, Math.min(n * 20 + 40, 760)), 'doc') && c.m.size > LIM) c.badge(`${tr('beginning')} · ${size(c.m.size)}`); else c.sub(tr('lines', { n })); }
 // HTML e Markdown ficam num quadro isolado: sem scripts, sem rede, sem acesso ao app.
 function frame(c, h, w = 860) { const f = el('iframe'); f.setAttribute('sandbox', ''); f.srcdoc = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'; font-src data:">' + h; const d = el('div'); d.append(f); c.show(d, w, 760, 'doc'); }
 export const html = async c => frame(c, await part(c), 1000);

@@ -1119,3 +1119,43 @@ BoltPreview jetzt öffnen
 今すぐ BoltPreview を開く
 지금 BoltPreview 열기
 Открыть BoltPreview сейчас
+[kClick]
+Click
+Clique
+Clic
+Clic
+Klick
+单击
+クリック
+클릭
+Щелчок
+[dPages]
+In the preview, goes through the pages
+Na prévia, passa as páginas do documento
+En la vista previa, pasa las páginas
+Nell'anteprima, scorre le pagine
+In der Vorschau durch die Seiten blättern
+在预览中翻页
+プレビュー内でページを移動
+미리 보기에서 페이지 넘기기
+В окне просмотра листает страницы
+[kWheel]
+Ctrl + wheel
+Ctrl + roda
+Ctrl + rueda
+Ctrl + rotella
+Strg + Mausrad
+Ctrl + 滚轮
+Ctrl + ホイール
+Ctrl + 휠
+Ctrl + колесо
+[dWheel]
+Zooms (photos and 3D: just the wheel)
+Dá zoom (em fotos e 3D, só a roda)
+Zoom (en fotos y 3D, solo la rueda)
+Zoom (foto e 3D: solo la rotella)
+Zoomt (Fotos und 3D: nur Mausrad)
+缩放（照片和 3D 只需滚轮）
+ズーム（写真と 3D はホイールのみ）
+확대/축소(사진과 3D는 휠만)
+Масштаб (фото и 3D: просто колесо)

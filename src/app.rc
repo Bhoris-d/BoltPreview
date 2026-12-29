@@ -3,8 +3,8 @@
 1 ICON "app.ico"
 1 24 "app.manifest"
 VS_VERSION_INFO VERSIONINFO
-FILEVERSION 1,8,0,0
-PRODUCTVERSION 1,8,0,0
+FILEVERSION 1,8,1,0
+PRODUCTVERSION 1,8,1,0
 BEGIN
  BLOCK "StringFileInfo"
  BEGIN
@@ -14,7 +14,7 @@ BEGIN
    VALUE "CompanyName", "Bruno Silva"
    VALUE "LegalCopyright", "© 2026 Bruno Silva. For personal and internal use. Sale and external distribution are prohibited."
    VALUE "ProductName", "BoltPreview"
-   VALUE "FileVersion", "1.8.0"
+   VALUE "FileVersion", "1.8.1"
   END
  END
  BLOCK "VarFileInfo"

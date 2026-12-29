@@ -1,6 +1,6 @@
 {
   "name": "boltpreview",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "private": true,
   "description": "Preview files on Windows with the space bar",
   "author": "Bruno Silva",

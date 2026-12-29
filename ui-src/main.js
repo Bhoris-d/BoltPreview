@@ -106,7 +106,7 @@ function media(c, k) {
     };
   });
 }
-const VERSION = '1.8';
+const VERSION = '1.8.1';
 function about(m) {
   const d = el('div', 'hi'); d.innerHTML = `<img src="logo.svg" width="76" height="76" alt=""><h1>BoltPreview</h1><p>${t('version', { v: VERSION })}</p>
   <p class="by">${t('by', { name: '<b>Bruno Silva</b>' })}</p><p>${t('use1')}<br>${t('use2')}</p>
@@ -119,7 +119,7 @@ function welcome(m) {
   if (m.view === 'about') return about(m);
   if (m.view === 'plugins') return plugins.screen(stage, host, m.note);
   const d = el('div', 'hi'), key = k => `<kbd>${t(k)}</kbd>`; d.innerHTML = `<h1>${t('hello')}</h1><p>${t('hello2')}</p>
-  <dl><dt>${key('kSpace')}</dt><dd>${t('dSpace')}</dd><dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd></dt><dd>${t('dArrows')}</dd><dt>${key('kEnter')}</dt><dd>${t('dEnter')}</dd><dt><kbd>Esc</kbd></dt><dd>${t('close')}</dd><dt>${key('kEdges')}</dt><dd>${t('dEdges')}</dd></dl>
+  <dl><dt>${key('kSpace')}</dt><dd>${t('dSpace')}</dd><dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd></dt><dd>${t('dArrows')}</dd><dt>${key('kClick')} <kbd>↑</kbd> <kbd>↓</kbd></dt><dd>${t('dPages')}</dd><dt>${key('kWheel')}</dt><dd>${t('dWheel')}</dd><dt>${key('kEnter')}</dt><dd>${t('dEnter')}</dd><dt><kbd>Esc</kbd></dt><dd>${t('close')}</dd><dt>${key('kEdges')}</dt><dd>${t('dEdges')}</dd></dl>
   <div class="opts"><label><input type="checkbox" ${m.auto ? 'checked' : ''}>${t('autostart')}</label><select aria-label="${t('language')}"><option value="auto">${t('autoLang')}</option>${Object.entries(NAMES).map(([k, n]) => `<option value="${k}" lang="${k}">${n}</option>`).join('')}</select></div>
   <div class="row"><button class="alt">${t('about')}</button><button class="alt">${t('plugins')}</button><button class="go">${t('gotIt')}</button></div>`;
   const sel = d.querySelector('select'); sel.value = m.langSet || 'auto'; sel.onchange = () => host('idioma|' + sel.value);
@@ -130,13 +130,22 @@ function applyLang(l) {
   if (!setLang(l)) return; const lab = (q, k, tip) => { const e = $(q); e.setAttribute('aria-label', t(k)); if (tip) e.title = t(tip); };
   lab('#x', 'close', 'closeTip'); lab('#full', 'full', 'full'); lab('#prev', 'prev', 'prev'); lab('#next', 'next', 'next'); lab('#spin', 'loading'); $('#open').title = t('openTip');
 }
+// Documentos que rolam: ↑ ↓ Page Up/Down Home End andam dentro deles; ← → trocam de arquivo.
+function scrollKey(k) {
+  if (!['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(k)) return false;
+  const s = [...stage.querySelectorAll('.pages,.doc,.ppt,.pgs,.sheet .t,pre,.rows,.sw,.font,.plug')].find(x => x.scrollHeight > x.clientHeight + 4); if (!s) return false;
+  const page = s.clientHeight * .9, d = { ArrowUp: -70, ArrowDown: 70, PageUp: -page, PageDown: page, Home: -1e9, End: 1e9 }[k]; s.scrollBy({ top: d }); return true;
+}
+stage.addEventListener('pointerdown', () => host('foco'), true);   // garante que o teclado passe para a prévia
 addEventListener('keydown', e => {
   if (e.target.tagName === 'SELECT' && e.key !== 'Escape') return;
+  if (e.ctrlKey && !e.altKey && cur?.zoomKey && ['+', '=', '-', '0'].includes(e.key)) { cur.zoomKey(e.key === '0' ? 0 : e.key === '-' ? -1 : 1); e.preventDefault(); return; }
   if (e.ctrlKey || e.altKey || e.metaKey) return;
   const onBtn = document.activeElement?.matches?.('button,input,select') && document.activeElement.closest('.hi');
   const k = e.key;
   if (k === 'Escape' || (k === ' ' && !onBtn)) host('close');
   else if (k === 'Enter' && !onBtn) host('open');
+  else if (cur && (cur.keys?.(k) || scrollKey(k))) ;
   else if (k === 'ArrowLeft' || k === 'ArrowUp') host('nav|-1');
   else if (k === 'ArrowRight' || k === 'ArrowDown') host('nav|1');
   else if (k === 'f' || k === 'F') host('full'); else return;

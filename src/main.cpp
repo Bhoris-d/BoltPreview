@@ -460,7 +460,7 @@ void welcome(const wchar_t* view = L"", const wchar_t* note = L"") {
   if (!pageReady) return;
   welcomeOpen = true; sizeKind.clear(); current.clear(); items.clear();
   post(L"{\"t\":\"welcome\",\"view\":" + jstr(view) + L",\"note\":" + jstr(note) + L",\"auto\":" + wstring(autostart() ? L"true" : L"false") + L"," + screenJson() + L"}");
-  wantW = 600; wantH = 500; showNow(); SetForegroundWindow(wnd);
+  wantW = 600; wantH = 570; showNow(); SetForegroundWindow(wnd);
 }
 void refreshSelection() {      // acompanha setas e cliques no Explorer enquanto a prévia está aberta
   if (!visible) return;
@@ -508,6 +508,7 @@ void onMessage(const wstring& m) {
   else if (c == L"size") { if (current.empty() || docs.empty() || num(1) != docs.rbegin()->first) return; wantW = num(2); wantH = num(3); sizeKind = a.size() > 4 ? a[4] : L""; savedSize(sizeKind, wantW, wantH); showNow(); }
   else if (c == L"tipo") { if (!visible && a.size() > 1) savedSize(a[1], wantW, wantH); }
   else if (c == L"pong") pingAt = 0;
+  else if (c == L"foco") { if (visible && GetForegroundWindow() != wnd) { SetForegroundWindow(wnd); if (ctl) ctl->MoveFocus(0); } }
   else if (c == L"close") hide();
   else if (c == L"nav") navigate(num(1));
   else if (c == L"full") toggleFull();

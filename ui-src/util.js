@@ -31,3 +31,14 @@ export async function thumb(c, note) {
   const d = el('div', 'img'); d.append(img); if (c.show(d, img.naturalWidth, img.naturalHeight)) c.badge(note || tr('winThumb') + ' · ' + size(c.m.size)); return true;
 }
 export const wic = (c, load) => load(c, c.url('i'), { wait: true, alpha: /tif|dds|png|emf|wmf/.test(c.ext) });   // leitor do próprio Windows
+// Ctrl + roda (ou pinça no touchpad) e Ctrl + / - / 0: zoom que mantém no lugar o ponto sob o cursor. Com zoom, dá para arrastar.
+export function zoomable(c, sc, apply, { max = 6, keep, note = '' } = {}) {
+  let z = 1; const to = (nz, x, y) => {
+    nz = Math.max(.5, Math.min(max, nz)); if (Math.abs(nz - 1) < .03) nz = 1; if (nz === z) return; const r = sc.getBoundingClientRect(); x ??= r.left + r.width / 2; y ??= r.top + r.height / 2;
+    const mx = x - r.left, my = y - r.top, k = nz / z, sx = sc.scrollLeft, sy = sc.scrollTop, back = keep?.(x, y); z = nz; apply(z);
+    if (back) back(); else sc.scrollTo((sx + mx) * k - mx, (sy + my) * k - my); sc.classList.toggle('grab', z > 1); c.badge(z === 1 ? note : Math.round(z * 100) + '%');
+  };
+  sc.addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); to(z * Math.exp(-Math.max(-120, Math.min(120, e.deltaY)) * (Math.abs(e.deltaY) < 40 ? .01 : .0018)), e.clientX, e.clientY); }, { passive: false });
+  c.zoomKey = d => to(d ? z * 1.2 ** d : 1); return () => z;
+}
+export function dragScroll(sc) { sc.addEventListener('pointerdown', e => { if (e.button || !sc.classList.contains('grab')) return; const x = e.clientX + sc.scrollLeft, y = e.clientY + sc.scrollTop, mv = v => sc.scrollTo(x - v.clientX, y - v.clientY), up = () => { removeEventListener('pointermove', mv); removeEventListener('pointerup', up); }; addEventListener('pointermove', mv); addEventListener('pointerup', up); }); }

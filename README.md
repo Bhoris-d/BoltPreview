@@ -19,6 +19,8 @@ Some design files show only the preview image stored inside them.
 |---|---|
 | Space | Opens and closes the preview |
 | Arrows | Go to another file |
+| ↑ ↓ after clicking the preview | Go through the pages of the document (← → still change files) |
+| Ctrl + mouse wheel | Zooms in documents. In photos and 3D, just the wheel |
 | Enter | Opens in the default app |
 | Esc | Closes |
 
@@ -39,7 +41,7 @@ See [how to write one](PLUGINS.md).
 
 ## Status
 
-Version 1.8.0. Tested in a simulated environment (Wine and Chromium). Testing on real Windows is still in progress.
+Version 1.8.1. Working on Windows. If a file does not open, please report it in Issues.
 
 ## Building the installer (Linux)
 

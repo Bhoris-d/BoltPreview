@@ -1,6 +1,6 @@
 // Arquivos Adobe que não são imagem: páginas do InDesign, projetos do Premiere/After Effects/Audition, paletas e pincéis.
 import { t, num } from './i18n.js';
-import { el, fetchAll, size, thumb } from './util.js';
+import { zoomable, el, fetchAll, size, thumb } from './util.js';
 import { app } from './any.js';
 const latin = u => new TextDecoder('latin1').decode(u), base = p => p.split(/[\\/]/).pop(), unx = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&#(x?)([0-9a-f]+);/gi, (_, x, n) => String.fromCodePoint(parseInt(n, x ? 16 : 10))).replace(/&amp;/g, '&');
 const uniq = a => [...new Set(a.filter(Boolean))];
@@ -43,6 +43,7 @@ export async function indd(c) {
   const im = (await Promise.all(L.slice(0, 300).map(async b => { const i = new Image(); i.src = 'data:image/jpeg;base64,' + b; try { await i.decode(); return i; } catch { return null; } }))).filter(Boolean); if (!c.live()) return; if (!im.length || (im.length === 1 && im[0].naturalWidth < 200 && await thumb(c))) return im.length ? undefined : app(c);
   const d = el('div', 'pgs'), W = im[0].naturalWidth, H = im[0].naturalHeight, h = im.length > 1 ? 330 : 560; d.style.setProperty('--h', h + 'px');
   im.forEach((i, n) => { const f = el('figure'); i.alt = t('page', { i: n + 1 }); f.append(i); if (im.length > 1) f.append(el('figcaption', '', n + 1)); d.append(f); });
+  zoomable(c, d, z => d.style.setProperty('--h', h * z + 'px'), { max: 4 });
   if (!c.show(d, im.length > 1 ? Math.min(4, im.length) * (h * W / H + 18) + 60 : h * W / H + 48, im.length > 1 ? (im.length > 4 ? 740 : 420) : 610, 'doc')) return; c.sub(t('pages', { n: im.length })); c.badge(t('embedded'));
 }
 // ---------- paletas de cores ----------

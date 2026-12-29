@@ -7,10 +7,10 @@ RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\BoltPreview"
 SetCompressor /SOLID lzma
 ManifestDPIAware true
-VIProductVersion 1.8.0.0
+VIProductVersion 1.8.1.0
 VIAddVersionKey /LANG=1033 ProductName "BoltPreview"
 VIAddVersionKey /LANG=1033 FileDescription "BoltPreview Setup"
-VIAddVersionKey /LANG=1033 FileVersion "1.8.0"
+VIAddVersionKey /LANG=1033 FileVersion "1.8.1"
 VIAddVersionKey /LANG=1033 LegalCopyright "© 2026 Bruno Silva. For personal and internal use. Sale and external distribution are prohibited."
 VIAddVersionKey /LANG=1033 CompanyName "Bruno Silva"
 BrandingText "BoltPreview · $(T_BY)"
@@ -75,7 +75,7 @@ Section "$(T_REQ)" S1
   WriteRegStr HKCU "Software\Classes\BoltPreview.Plugin\shell\open\command" "" '"$INSTDIR\BoltPreview.exe" "%1"'
   WriteRegStr HKCU "${UN}" DisplayName "BoltPreview"
   WriteRegStr HKCU "${UN}" Publisher "Bruno Silva"
-  WriteRegStr HKCU "${UN}" DisplayVersion "1.8.0"
+  WriteRegStr HKCU "${UN}" DisplayVersion "1.8.1"
   WriteRegStr HKCU "${UN}" DisplayIcon "$INSTDIR\BoltPreview.exe"
   WriteRegStr HKCU "${UN}" UninstallString '"$INSTDIR\Desinstalar.exe"'
   WriteRegDWORD HKCU "${UN}" NoModify 1

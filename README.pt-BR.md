@@ -30,12 +30,14 @@ Veja [como criar o seu](PLUGINS.pt-BR.md).
 |---|---|
 | Espaço | Abre e fecha a prévia |
 | Setas | Passa para outro arquivo |
+| ↑ ↓ depois de clicar na prévia | Passa as páginas do documento (← → continuam trocando de arquivo) |
+| Ctrl + roda do mouse | Dá zoom nos documentos. Em fotos e 3D, só a roda |
 | Enter | Abre no programa padrão |
 | Esc | Fecha |
 
 ## Estado do projeto
 
-Versão 1.8.0. Testado em ambiente simulado (Wine e Chromium); os testes no Windows real ainda estão em andamento.
+Versão 1.8.1. Funcionando no Windows. Se algum arquivo não abrir, avise em Issues.
 
 ## Como gerar o instalador (Linux)
 

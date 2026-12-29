@@ -18,6 +18,7 @@ function zoom(c, box, n, natW) {
   box.addEventListener('wheel', e => { e.preventDefault(); at(k * Math.exp(-e.deltaY * (e.ctrlKey ? .01 : .0022)), e.clientX, e.clientY); }, { passive: false });
   box.ondblclick = e => at(k > 1 ? 1 : Math.max(2, natW / dpr() / base()), e.clientX, e.clientY);
   box.onpointerdown = e => { if (k === 1 || e.button) return; const sx = e.clientX - x, sy = e.clientY - y; box.setPointerCapture(e.pointerId); box.onpointermove = v => { x = v.clientX - sx; y = v.clientY - sy; set(); }; box.onpointerup = () => box.onpointermove = null; };
+  c.zoomKey = d => { const r = box.getBoundingClientRect(); at(d ? k * 1.25 ** d : 1, r.left + r.width / 2, r.top + r.height / 2); };
   const ro = new ResizeObserver(() => { if (k > 1) set(); }); ro.observe(box); c.off.push(() => ro.disconnect());
 }
 export async function load(c, src, opt = {}) {
